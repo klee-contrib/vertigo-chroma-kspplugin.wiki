@@ -50,7 +50,7 @@ L'autocomplétion se déclenche avec `Ctrl + Space`. S'il y a une seule proposit
   * Navigation (`Ctrl + Click`) vers la définition KSP à partir d'un nom Java (DTO, Task)
 
 **Remarque** : le plugin se base uniquement sur le **mot Java**, indépendamment de son **sens** (méthode d'une certaine classe...).
-Par exemple, si une méthode de service a le même nom qu'une méthode de PAO, la navigation dirigera vers le DAO.
+Par exemple, si une méthode de service a le même nom qu'une méthode de PAO, la navigation dirigera vers la méthode de PAO.
 
 ## Recherches globales
 
