@@ -16,6 +16,7 @@ Pour les versions antérieures de Kasper (2 à 6), les fonctionnalités sont par
     * Commentaires SQL
     * Paramètres de la requête
     * Tags Java
+
 ### Outline
   * Outline navigable et triable
 
@@ -34,7 +35,11 @@ La navigation se fait en faisant un `Ctrl + Click` sur un mot du document dans l
 L'autocomplétion se déclenche avec `Ctrl + Space`. S'il y a une seule proposition, elle est automatiquement sélectionnée.
 
   * Domaine d'un paramètre de Task SQL
+  * Paramètre d'une Task SQL
 
+### Tooltip
+
+  * Affichage de la structure d'une table au survol d'un nom de table dans une Task SQL
 
 ## Editeur KPR
 
