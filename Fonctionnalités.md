@@ -17,6 +17,8 @@ Pour les versions antérieures de Kasper (2 à 6), les fonctionnalités sont par
     * Paramètres de la requête
     * Tags Java
 
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/ColorationSyntaxique.gif]]
+
 ### Outline
   * Outline navigable et triable
 
