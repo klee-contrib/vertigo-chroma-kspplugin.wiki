@@ -22,6 +22,8 @@ Pour les versions antérieures de Kasper (2 à 6), les fonctionnalités sont par
 ### Outline
   * Outline navigable et triable
 
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/Outline.gif]]
+
 ### Navigation
 
 La navigation se fait en faisant un `Ctrl + Click` sur un mot du document dans l'éditeur.
@@ -32,6 +34,8 @@ La navigation se fait en faisant un `Ctrl + Click` sur un mot du document dans l
   * Vers l'implémentation Java pour un nom de table SQL dans une requête SQL
   * Vers une classe Java pour un nom complet entre guillemets doubles
 
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/NavigationKsp.gif]]
+
 ### Autocomplétion
 
 L'autocomplétion se déclenche avec `Ctrl + Space`. S'il y a une seule proposition, elle est automatiquement sélectionnée.
@@ -39,9 +43,13 @@ L'autocomplétion se déclenche avec `Ctrl + Space`. S'il y a une seule proposit
   * Domaine d'un paramètre de Task SQL
   * Paramètre d'une Task SQL
 
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/AutocompletionKsp.gif]]
+
 ### Tooltip
 
   * Affichage de la structure d'une table au survol d'un nom de table dans une Task SQL
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/TooltipKsp.gif]]
 
 ## Editeur KPR
 
