@@ -1,7 +1,7 @@
 ## Procédure
 
   * Vérifier les [prérequis](./Prérequis)
-  * Récupérer l'archive `KspPluginSite` de [la dernière release](https://github.com/sebez/vertigo-chroma-ksplugin/releases).
+  * Récupérer l'archive `KspPluginSite` de [la dernière release](https://github.com/sebez/vertigo-chroma-kspplugin/releases).
   * Décompresser l'archive dans un dossier temporaire.
   * Dans Eclipse : 
     * `Menu Help > Install New Software`
