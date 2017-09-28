@@ -55,6 +55,8 @@ L'autocomplétion se déclenche avec `Ctrl + Space`. S'il y a une seule proposit
 
   * Navigation (`Ctrl + Click`) vers les fichiers KPR et KSP
 
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/NavigationKpr.gif]]
+
 ## Editeur Java
 
   * Navigation (`Ctrl + Click`) vers la définition KSP à partir d'un nom Java (DTO, Task)
