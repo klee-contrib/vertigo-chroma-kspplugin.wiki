@@ -2,7 +2,7 @@
 
 Cette page décrit toutes les fonctionnalités que le plugin fournit pour un projet sous Vertigo.
 
-Pour les versions antérieures de Kasper (2 à 6), les fonctionnalités sont partiellement implémentées.
+Les fonctionnalités sont également implémentées, pour **toutes les versions antérieures de Kasper (2 à 6)**.
 
 ## Editeur KSP
 
@@ -17,7 +17,7 @@ Pour les versions antérieures de Kasper (2 à 6), les fonctionnalités sont par
     * Paramètres de la requête
     * Tags Java
 
-[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/ColorationSyntaxique.gif]]
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/ColorationSyntaxiqueKsp.gif]]
 
 ### Outline
   * Outline navigable et triable
@@ -62,7 +62,9 @@ L'autocomplétion se déclenche avec `Ctrl + Space`. S'il y a une seule proposit
   * Navigation (`Ctrl + Click`) vers la définition KSP à partir d'un nom Java (DTO, Task)
 
 **Remarque** : le plugin se base uniquement sur le **mot Java**, indépendamment de son **sens** (méthode d'une certaine classe...).
-Par exemple, si une méthode de service a le même nom qu'une méthode de PAO, la navigation dirigera vers la méthode de PAO.
+Ainsi, si on respecte la même convention de nommage pour la méthode de DAO/PAO, la méthode de service, et la méthode de webservice, on peut naviguer vers la Task KSP directement depuis chacune de ces méthodes.
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/NavigationJava.gif]]
 
 ## Recherches globales
 
@@ -81,3 +83,9 @@ Si plusieurs projets sont ouverts dans le workspace :
 ## Thème de couleur
 
 Pour les développeurs utilisant le thème `Dark` d'Eclipse (fond noir), la coloration syntaxique de l'éditeur KSP s'adapte automatiquement (les couleurs complémentaires sont utilisées).
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/DarkTheme.gif]]
+
+## Détection de version
+
+Le plugin détecte automatiquement la version de Vertigo/Kasper et adapte les fonctionnalités en fonction.
