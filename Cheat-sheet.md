@@ -41,7 +41,7 @@ Cette page liste les commandes utilisées par le plugin Eclipse.
 		</tr>
 		<tr>
 			<td>  </td>
-			<td><code>Ctrl + Alt + Shift + W</code></td>
+			<td><code>Ctrl + Alt + Shift + R</code></td>
 			<td>Recherche globale d'une route de webservice</td>
 		</tr>
 	</tbody>
