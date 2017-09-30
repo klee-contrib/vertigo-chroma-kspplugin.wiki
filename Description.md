@@ -1,0 +1,1 @@
+Ce dépôt contient un projet de plugin Eclipse pour améliorer l'expérience de développement sous [Vertigo](https://github.com/KleeGroup/vertigo).
