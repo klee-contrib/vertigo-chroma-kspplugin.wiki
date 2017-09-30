@@ -1,5 +1,3 @@
-# Fonctionnalités du plugin
-
 Cette page décrit toutes les fonctionnalités que le plugin fournit pour un projet sous Vertigo.
 
 Les fonctionnalités sont également implémentées, pour **toutes les versions antérieures de Kasper (2 à 6)**.
@@ -66,13 +64,49 @@ Ainsi, si on respecte la même convention de nommage pour la méthode de DAO/PAO
 
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/NavigationJava.gif]]
 
-## Recherches globales
+## Recherche de déclaration KSP
 
-Dans le menu principal, le menu `Vertigo` propose :
-  * Recherche d'une déclaration KSP par son nom Java (`Ctrl + Shift + D`)
-  * Recherche d'une route de webservice (`Ctrl + Alt + Shift + R`)
-  * Recherche d'une méthode d'implémentation de service (`Ctrl + Alt + Shift + S`)
-  * Recherche d'un DTO (`Ctrl + Alt + Shift + D`)
+La fenêtre de recherche s'ouvre via le menu Vertigo ou avec le raccourci `Ctrl + Shift + D`.
+
+Elle permet de rechercher une **déclaration KSP** par le **nom Java** de l'objet.
+  * Task SQL (`getUtilisateurListByCritere`, ...)
+  * DTO (`UtilisateurCritere`, ...)
+  * Domaine (`Commentaire`, ...)
+  * Tout objet déclaré dans les KSP (index de recherche, facet, publisher node...)
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/RechercheKsp.gif]]
+
+## Recherche de route
+
+La fenêtre de recherche s'ouvre via le menu Vertigo ou avec le raccourci `Ctrl + Alt + Shift + R`.
+
+Elle permet de rechercher une **méthode de WebService** par sa **route complète**.
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/RechercheRoute.gif]]
+
+## Recherche de DAO/PAO
+
+La fenêtre de recherche s'ouvre via le menu Vertigo ou avec le raccourci `Ctrl + Alt + Shift + P`.
+
+Elle permet de rechercher une **méthode de DAO/PAO** par son **nom Java**.
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/RechercheDaoPao.gif]]
+
+## Recherche de service
+
+La fenêtre de recherche s'ouvre via le menu Vertigo ou avec le raccourci `Ctrl + Alt + Shift + S`.
+
+Elle permet de rechercher une **méthode d'implémentation de service métier** par son **nom Java**.
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/RechercheService.gif]]
+
+## Recherche de DTO
+
+La fenêtre de recherche s'ouvre via le menu Vertigo ou avec le raccourci `Ctrl + Alt + Shift + D`.
+
+Elle permet de rechercher une **une classe de DTO** par son **nom Java**.
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/RechercheDto.gif]]
 
 ## Support multi-projets
 
