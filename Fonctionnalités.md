@@ -64,6 +64,12 @@ Ainsi, si on respecte la même convention de nommage pour la méthode de DAO/PAO
 
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/NavigationJava.gif]]
 
+## Menu Vertigo
+
+Un menu Vertigo est disponible dans le menu principal pour accéder aux fonctions globales, décrites ci-après.
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/MenuVertigo.gif]]
+
 ## Recherche de déclaration KSP
 
 La fenêtre de recherche s'ouvre via le menu Vertigo ou avec le raccourci `Ctrl + Shift + D`.
