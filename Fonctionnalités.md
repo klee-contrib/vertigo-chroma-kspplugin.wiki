@@ -108,12 +108,6 @@ Elle permet de rechercher une **une classe de DTO** par son **nom Java**.
 
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/RechercheDto.gif]]
 
-## Support multi-projets
-
-Si plusieurs projets sont ouverts dans le workspace : 
-  * les recherches globales se font dans **tout le workspace**
-  * la navigation (`Ctrl + Click`) se fait dans **le projet courant**
-
 ## Thème de couleur
 
 Pour les développeurs utilisant le thème `Dark` d'Eclipse (fond noir), la coloration syntaxique de l'éditeur KSP s'adapte automatiquement (les couleurs complémentaires sont utilisées).
@@ -123,3 +117,9 @@ Pour les développeurs utilisant le thème `Dark` d'Eclipse (fond noir), la colo
 ## Détection de version
 
 Le plugin détecte automatiquement la version de Vertigo/Kasper et adapte les fonctionnalités en fonction.
+
+## Support multi-projets
+
+Si plusieurs projets sont ouverts dans le workspace : 
+  * les recherches globales se font dans **tout le workspace**
+  * la navigation (`Ctrl + Click`) se fait dans **le projet courant**
