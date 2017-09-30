@@ -2,7 +2,7 @@
 
 Le plugin a été développé avec pour cible principale Vertigo (toute version).
 
-Il supporte également toutes les version de Kasper de 2 à 6 (partiellement).
+Il supporte également toutes les version de Kasper de 2 à 6.
 
 La version de Kasper d'un projet est automatiquement détectée par le plugin.
 
