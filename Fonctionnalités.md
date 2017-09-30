@@ -88,6 +88,12 @@ La fenêtre de recherche s'ouvre via le menu Vertigo ou avec le raccourci `Ctrl 
 
 Elle permet de rechercher une **méthode de WebService** par sa **route complète**.
 
+**Remarque** : la route indexée est celle **déclarée dans la classe Java** (avec la syntaxe `{param}` pour les paramètres. 
+
+Les routes avec la syntaxe Javascript (`${param}`) ou avec des valeurs pour les paramètres ne seront pas détectées. 
+
+Il faut rechercher la partie de la route sans paramètre en utilisant le caractère joker (`*`).
+
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/RechercheRoute.gif]]
 
 ## Recherche de DAO/PAO
