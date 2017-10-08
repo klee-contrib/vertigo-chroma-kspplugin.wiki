@@ -37,16 +37,49 @@ ___
 
 `Ctrl + Click` sur la classe Java.
 ___
+### Dans un fichier KSP, naviguer vers le DTO Java correspondant à une table SQL
+
+`Ctrl + Click` sur le nom de la table dans la requête SQL.
+___
 ### Dans un fichier KSP, afficher la structure d'une table SQL
 
-Mettre la souris au dessus du nom de la table dans la requête.
+Mettre la souris au dessus du nom de la table dans la requête SQL.
 ___
-### J'ai une route, je veux la requête SQL
 
-  * Dans l'onglet Network de mon navigateur, je copie la route
-  * J'ouvre la recherche globale de route (`Ctrl + Alt + Shift + R`)
-  * Je colle la route
-  * J'ouvre la route
-  * Je fais `Ctrl + Click` sur le nom du service pour aller sur la Task SQL du même nom
+### Dans un fichier KSP, autocompléter un paramètre de Task SQL
 
-[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/RecitRouteVersSql.gif]]
+Taper `#` pour déclencher automatiquement la complétion
+
+Taper `Ctrl + Space` pour déclencher la complétion (au milieu d'un mot commençant par `#`).
+___
+### Dans un fichier KSP, autocompléter un domaine
+
+Taper `Ctrl + Space` pour déclencher la complétion (au milieu d'un mot commençant par `D`) (pour `DO_`).
+___
+
+### Dans un fichier KSP, trier la outline
+
+Cliquer sur le bouton de tri dans la barre d'outils de la outline.
+___
+
+### Dans un fichier KPR, naviguer vers un fichier KPR/KSP référencé
+
+`Ctrl + Click` sur le chemin du fichier.
+___
+
+### Dans un fichier Java, naviguer vers la déclaration KSP d'un DTO
+
+`Ctrl + Click` sur le nom du DTO, `Open Ksp declaration`.
+
+___
+
+### Dans un fichier Java, naviguer vers la déclaration KSP d'une Task SQL
+
+`Ctrl + Click` sur le nom de la méthode, `Open Ksp declaration`.
+
+Seule la valeur du mot compte, il n'est pas nécessaire que ce soit la méthode correspondante.
+___
+
+### Connaître la version installée du plugin KSP
+
+Menu `Vertigo > About KSP Plugin`.
