@@ -7,5 +7,5 @@
     * [Fonctionnalités](./Fonctionnalités)
     * [Comment faire pour...](./Comment-faire-pour...)
     * [Cheat sheet](./Cheat-sheet)
-  * [FAQ](.FAQ)
+  * [FAQ](./FAQ)
   * [Contribution](./Contribution)
