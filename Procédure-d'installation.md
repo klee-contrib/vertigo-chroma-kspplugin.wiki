@@ -17,6 +17,8 @@ L'installation automatique passe par un update site Eclipse publié sur le web.
 
 Si le plugin est correctement installé, un menu `Vertigo` est présent dans le menu principal.
 
+![Installation](https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/InstallationAuto.gif)
+
 ## Installation manuelle
 
 L'installation manuelle passe par le téléchargement d'une archive.
