@@ -36,7 +36,9 @@ La navigation se fait en faisant un `Ctrl + Click` sur un mot du document dans l
 
 ### Autocomplétion
 
-L'autocomplétion se déclenche avec `Ctrl + Space`. S'il y a une seule proposition, elle est automatiquement sélectionnée.
+L'autocomplétion se déclenche avec `Ctrl + Space`. 
+
+S'il y a une seule proposition, elle est automatiquement sélectionnée.
 
   * Domaine d'un paramètre de Task SQL
   * Paramètre d'une Task SQL
@@ -60,7 +62,11 @@ L'autocomplétion se déclenche avec `Ctrl + Space`. S'il y a une seule proposit
   * Navigation (`Ctrl + Click`) vers la définition KSP à partir d'un nom Java (DTO, Task)
 
 **Remarque** : le plugin se base uniquement sur le **mot Java**, indépendamment de son **sens** (méthode d'une certaine classe...).
-Ainsi, si on respecte la même convention de nommage pour la méthode de DAO/PAO, la méthode de service, et la méthode de webservice, on peut naviguer vers la Task KSP directement depuis chacune de ces méthodes.
+
+Ainsi, on peut **naviguer directement vers la Task KSP** depuis chacune de ces méthodes (définition ou appel) si elles ont le **même nom** :
+  * la méthode de DAO/PAO et son appel
+  * la méthode de service et son appel
+  * la méthode de webservice
 
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/NavigationJava.gif]]
 
