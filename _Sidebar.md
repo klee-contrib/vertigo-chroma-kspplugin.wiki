@@ -3,8 +3,9 @@
   * Installation
     * [Prérequis](./Prérequis)
     * [Procédure](./Proc%C3%A9dure-d'installation)
-  * [Fonctionnalités](./Fonctionnalités)
-  * [Comment faire pour...](./Comment-faire-pour...)
-  * [Cheat sheet](./Cheat-sheet)
+  * Documentation
+    * [Fonctionnalités](./Fonctionnalités)
+    * [Comment faire pour...](./Comment-faire-pour...)
+    * [Cheat sheet](./Cheat-sheet)
   * [FAQ](.FAQ)
-  * [Contribution](./Issue)
+  * [Contribution](./Contribution)
