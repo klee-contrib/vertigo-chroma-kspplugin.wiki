@@ -1,4 +1,4 @@
-Cette page décrit toutes les fonctionnalités que le plugin fournit pour un projet sous Vertigo.
+Cette page décrit toutes les fonctionnalités que le plugin fournit pour un projet sous [Vertigo](https://github.com/KleeGroup/vertigo).
 
 Les fonctionnalités sont également implémentées, pour **toutes les versions antérieures de Kasper (2 à 6)**.
 
