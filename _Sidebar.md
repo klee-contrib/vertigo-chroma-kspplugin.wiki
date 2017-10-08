@@ -12,7 +12,7 @@
 ## Usage
 
   * [Fonctionnalités](./Fonctionnalités)
-  * [Récits utilisateur](./R%C3%A9cits-utilisateur)
+  * [Comment faire pour...](./Comment-faire-pour...)
   * [Cheat sheet](./Cheat-sheet)
 
 ## Contribution
