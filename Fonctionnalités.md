@@ -43,6 +43,8 @@ S'il y a une seule proposition, elle est automatiquement sélectionnée.
   * Domaine d'un paramètre de Task SQL
   * Paramètre d'une Task SQL
 
+L'autocomplétion n'est pas sensible à la casse.
+
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/AutocompletionKsp.gif]]
 
 ### Tooltip
