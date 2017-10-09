@@ -20,3 +20,8 @@ Ce serait assez compliqué :
 
 ___
 
+### Pourquoi les raccourcis clavier sont aussi compliqués ?
+
+La stratégie était de choisir des raccourcis non utilisés par Eclipse et les plugins utilisés à Klee.
+
+Chacun est libre de changer les raccourcis sur son Eclipse : `Menu Windows > Preferences > General > Keys`
