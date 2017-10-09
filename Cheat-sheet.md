@@ -47,3 +47,5 @@ Cette page liste les commandes utilisées par le plugin Eclipse.
 	</tbody>
 </table>
 
+
+Chacun est libre de changer les raccourcis sur son Eclipse : `Menu Windows > Preferences > General > Keys`
