@@ -29,3 +29,7 @@ Chacun est libre de changer les raccourcis sur son Eclipse : `Menu Windows > Pre
 ### Pourquoi chroma ?
 
 Chroma = couleur = coloration syntaxique.
+
+### Quelle est la version installée du Plugin ?
+
+Menu `Vertigo > About KSP Plugin`
