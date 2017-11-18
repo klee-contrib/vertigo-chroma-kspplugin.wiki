@@ -1,3 +1,8 @@
+### Configurer la version de Vertigo/Kasper d'un projet
+
+Propriétés du projet, page `Vertigo`.
+___
+
 ### Trouver une déclaration KSP à partir du nom Java
 
 Faire une recherche de KSP (`Ctrl + Shift + D`).
