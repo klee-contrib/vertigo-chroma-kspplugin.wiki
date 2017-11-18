@@ -128,15 +128,21 @@ Elle permet de rechercher une **une classe de DTO** par son **nom Java**.
 
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/RechercheDto.gif]]
 
+## Gestion de la version du framework Vertigo/Kasper
+
+Le plugin détecte **automatiquement** la version de Vertigo/Kasper de chaque projet et adapte les fonctionnalités en fonction.
+
+Il se base sur la présence discriminante de classes dans le classpath du projet.
+
+En cas de faux positif, la version est **consultable** et **modifiable** dans les propriétés du projet, dans la page `Vertigo`
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/ChangeVersion.gif]]
+
 ## Thème de couleur
 
 Pour les développeurs utilisant le thème `Dark` d'Eclipse (fond noir), la coloration syntaxique de l'éditeur KSP s'adapte automatiquement (les couleurs complémentaires sont utilisées).
 
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/DarkTheme.gif]]
-
-## Détection de version
-
-Le plugin détecte automatiquement la version de Vertigo/Kasper et adapte les fonctionnalités en fonction.
 
 ## Support multi-projets
 
