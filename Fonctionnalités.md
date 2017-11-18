@@ -30,7 +30,8 @@ La navigation se fait en faisant un `Ctrl + Click` sur un mot du document dans l
   * Vers la définition KSP pour tous les domaines, contraintes, formatter, ...
   * Vers l'implémentation Java pour une Task
   * Vers l'implémentation Java pour un nom de table SQL dans une requête SQL
-  * Vers une classe Java pour un nom complet entre guillemets doubles
+  * Vers une classe Java du classpath pour un nom complet entre guillemets doubles
+  * Vers une classe Java du projet pour un nom simple entre guillemets doubles
 
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/NavigationKsp.gif]]
 
