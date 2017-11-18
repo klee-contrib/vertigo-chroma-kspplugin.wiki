@@ -21,6 +21,11 @@ Les logs d'Eclipse se trouvent dans le fichier `.metadata\.log` du dossier du wo
 
 Faire une recherche sur le mot `chroma` pour trouver les exceptions liées au plugin KSP.
 
+Les logs du plugin auront cette forme :
+
+    !ENTRY io.vertigo.chroma.kspPlugin 1 0 2017-11-18 10:26:17.343
+    !MESSAGE Projet potiron-api en version VERTIGO
+
 ## Développement
 
 Pour participer au développement du plugin (et proposer des Pull Request), il faut pouvoir modifier et exécuter le plugin en debug.
