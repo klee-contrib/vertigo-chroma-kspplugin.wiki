@@ -1,9 +1,23 @@
-Foire aux questions
-
 ### J'ai installé le plugin mais le menu Vertigo n'apparaît pas
 
 Cela se produit si Eclipse n'est pas exécuté avec Java 8. Voir les [prérequis](./Prérequis).
 
+___
+
+### J'ai démarré Eclipse et les fonctionnalités du plugin ne sont pas disponibles
+
+Au démarrage d'Eclipse, ou à l'ajout d'un projet, le plugin indexe tous les fichiers pertinents (fichier KSP, DTO, DAO, ...).
+
+Tant que l'indexation n'est pas terminée, les fonctionnalités utilisant ces ressources en cache ne sont pas disponibles : recherche, navigation etc. 
+
+L'indexation d'un projet peut prendre quelques secondes.
+
+___
+### Le plugin ne détecte pas de déclaration KSP
+
+Cela peut se passer si le plugin a mal détecté la version de Vertigo/Kasper.
+
+Vérifier la version de Vertigo/Kasper dans les propriétés du projet, page `Vertigo`.
 ___
 ### Pourquoi le plugin n'apporte pas d'auto-complétion du SQL dans les fichiers KSP ?
 
