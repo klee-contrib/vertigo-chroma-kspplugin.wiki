@@ -13,6 +13,16 @@ Tant que l'indexation n'est pas terminée, les fonctionnalités utilisant ces re
 L'indexation d'un projet peut prendre quelques secondes.
 
 ___
+
+### Le plugin est bien installé mais le fichier KSP n'a ni icône KSP, ni coloration, ni outline...
+
+Cela se passe si Eclipse est configuré pour ouvrir les fichiers KSP avec l'éditeur de texte standard.
+
+Menu `Windows > Preferences > General > Editors > File Associations`
+
+Sélectionner l'extension `*.ksp`, supprimer les éditeurs autres que `KSP Editor`.
+___
+
 ### Le plugin ne détecte pas de déclaration KSP
 
 Cela peut se passer si le plugin a mal détecté la version de Vertigo/Kasper.
