@@ -137,9 +137,19 @@ Le plugin détecte **automatiquement** la version de Vertigo/Kasper de chaque pr
 
 Il se base sur la présence discriminante de classes dans le classpath du projet.
 
-En cas de faux positif, la version est **consultable** et **modifiable** dans les propriétés du projet, dans la page `Vertigo`
+En cas de faux positif, la version est **consultable** et **modifiable** dans les propriétés du projet, dans la page `Vertigo`.
+
+Cette configuration est stockée dans le dossier `.settings` du projet.
 
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/ChangeVersion.gif]]
+
+## Classes parentes des DTO
+
+Si le projet utilise des classes personnalisées comme classes de base de DTO, le projet est configurable pour que les DTO soient correctement détectés par le plugin.
+
+Voir les propriétés du projet, dans la page `Vertigo`.
+
+[[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/ChangeDtoParents.gif]]
 
 ## Thème de couleur
 
