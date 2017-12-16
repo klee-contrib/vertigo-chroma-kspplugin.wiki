@@ -32,6 +32,7 @@ La navigation se fait en faisant un `Ctrl + Click` sur un mot du document dans l
   * Vers l'implémentation Java pour un nom de table SQL dans une requête SQL
   * Vers une classe Java du classpath pour un nom complet entre guillemets doubles
   * Vers une classe Java du projet pour un nom simple entre guillemets doubles
+  * Vers le test unitaire pour une Task
 
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/NavigationKsp.gif]]
 
@@ -63,6 +64,7 @@ L'autocomplétion n'est pas sensible à la casse.
 ## Editeur Java
 
   * Navigation (`Ctrl + Click`) vers la définition KSP à partir d'un nom Java (DTO, Task)
+  * Navigation (`Ctrl + Click`) vers le test unitaire à partir du nom Java d'une Task
 
 **Remarque** : le plugin se base uniquement sur le **mot Java**, indépendamment de son **sens** (méthode d'une certaine classe...).
 
