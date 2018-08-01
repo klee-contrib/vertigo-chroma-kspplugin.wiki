@@ -75,6 +75,15 @@ Ainsi, on peut **naviguer directement vers la Task KSP** depuis chacune de ces m
 
 [[https://github.com/sebez/vertigo-chroma-kspplugin/blob/master/vertigo-chroma-demo/NavigationJava.gif]]
 
+## Console de logs
+
+  * Navigation vers la définition d'un KSP à partir de son nom
+
+Par exemple, quand l'exécution des tasks SQL est loguée :
+<code>
+Finish /execute//* TaskEngine : TK_GET_RECETTE_LIST succes
+</code>
+
 ## Menu Vertigo
 
 Un menu Vertigo est disponible dans le menu principal pour accéder aux fonctions globales, décrites ci-après.
