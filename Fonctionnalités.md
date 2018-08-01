@@ -79,7 +79,8 @@ Ainsi, on peut **naviguer directement vers la Task KSP** depuis chacune de ces m
 
   * Navigation vers la définition d'un KSP à partir de son nom
 
-Par exemple, quand l'exécution des tasks SQL est loguée :
+Par exemple, quand l'exécution des tasks SQL est loguée : 
+
 <code>
 Finish /execute//* TaskEngine : TK_GET_RECETTE_LIST succes
 </code>
